@@ -57,3 +57,7 @@ client/
 ```
 
 El sitio es una SPA estática hecha con React, TypeScript, Vite y Tailwind CSS. No necesita una base de datos para su modo de exposición.
+
+## Licencia
+
+MIT © 2026 Sinhue Buenrostro. Ver [LICENSE](LICENSE).
